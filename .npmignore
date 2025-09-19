@@ -1,4 +1,12 @@
+# Development artifacts
 node_modules
 scripts/ensure-petrocloud-version.js
 *.tgz
 .idea
+*.log
+
+# Build output / caches
+coverage
+.DS_Store
+Thumbs.db
+test
