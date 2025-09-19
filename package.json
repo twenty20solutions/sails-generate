@@ -1,6 +1,6 @@
 {
-  "name": "sails-generate",
-  "version": "0.13.0",
+  "name": "@petrocloud/sails-generate",
+  "version": "0.13.0-petrocloud.0",
   "description": "Runner script for sails generators",
   "main": "lib/index.js",
   "directories": {
@@ -31,7 +31,9 @@
     "root-require": "~0.3.1"
   },
   "scripts": {
-    "test": "mocha"
+    "test": "mocha",
+    "preversion": "npm test",
+    "version": "node scripts/ensure-petrocloud-version.js"
   },
   "keywords": [
     "sails",
